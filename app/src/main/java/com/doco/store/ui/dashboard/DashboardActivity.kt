@@ -1,4 +1,4 @@
-package com.doco.store
+package com.doco.store.ui.dashboard;
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity

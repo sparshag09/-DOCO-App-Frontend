@@ -7,10 +7,10 @@ import android.widget.EditText
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import com.doco.store.R
-import com.doco.store.api.AuthApi
-import com.doco.store.api.LoginRequest
-import com.doco.store.api.RetrofitClient
-import com.doco.store.ui.dashboard.DashboardActivity
+//import com.doco.store.api.AuthApi
+//import com.doco.store.api.LoginRequest
+//import com.doco.store.api.RetrofitClient
+import com.doco.store.ui.dashboard.DashboardActivity;
 import com.doco.store.utils.SessionManager
 import retrofit2.Call
 import retrofit2.Callback
@@ -23,7 +23,7 @@ class LoginActivity : AppCompatActivity() {
         setContentView(R.layout.activity_login)
 
         val session = SessionManager(this)
-        val api = RetrofitClient.getClient().create(AuthApi::class.java)
+      /*  val api = RetrofitClient.getClient().create(AuthApi::class.java)
 
         val username = findViewById<EditText>(R.id.etUsername)
         val password = findViewById<EditText>(R.id.etPassword)
@@ -46,6 +46,6 @@ class LoginActivity : AppCompatActivity() {
                         Toast.makeText(this@LoginActivity, t.message, Toast.LENGTH_LONG).show()
                     }
                 })
-        }
+        }*/
     }
 }
